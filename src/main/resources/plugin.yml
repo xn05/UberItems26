@@ -1,0 +1,8 @@
+name: UberItems
+description: $description
+version: '${version}'
+
+main: thirtyvirus.uber.UberItems
+api-version: '26.1'
+
+authors: [ inceptives ]
